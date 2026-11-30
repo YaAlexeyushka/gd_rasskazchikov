@@ -1,0 +1,84 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world.gd" id="1_world"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/hud.tscn" id="3_hud"]
+[ext_resource type="Texture2D" path="res://assets/parallax/parallax-mountain-bg.png" id="4_sky"]
+[ext_resource type="Texture2D" path="res://assets/parallax/parallax-mountain-montain-far.png" id="5_far"]
+[ext_resource type="Texture2D" path="res://assets/parallax/parallax-mountain-mountains.png" id="6_mountains"]
+[ext_resource type="Texture2D" path="res://assets/parallax/parallax-mountain-trees.png" id="7_trees"]
+[ext_resource type="Texture2D" path="res://assets/parallax/parallax-mountain-foreground-trees.png" id="8_foreground"]
+[ext_resource type="AudioStream" path="res://audio/hit.ogg" id="9_fall"]
+
+[node name="Main" type="Node2D"]
+texture_filter = 1
+script = ExtResource("1_world")
+
+[node name="Backdrop" type="Node2D" parent="."]
+z_index = -4
+
+[node name="Sky" type="Parallax2D" parent="Backdrop"]
+scroll_scale = Vector2(0, 0)
+
+[node name="Sprite" type="Sprite2D" parent="Backdrop/Sky"]
+scale = Vector2(4.235294, 4.05)
+texture = ExtResource("4_sky")
+centered = false
+
+[node name="DistantMountain" type="Parallax2D" parent="Backdrop"]
+scroll_scale = Vector2(0.15, 0)
+repeat_size = Vector2(1088, 0)
+repeat_times = 2
+
+[node name="Sprite" type="Sprite2D" parent="Backdrop/DistantMountain"]
+position = Vector2(0, 8)
+scale = Vector2(4, 4)
+texture = ExtResource("5_far")
+centered = false
+
+[node name="Mountains" type="Parallax2D" parent="Backdrop"]
+scroll_scale = Vector2(0.32, 0)
+repeat_size = Vector2(2176, 0)
+
+[node name="Sprite" type="Sprite2D" parent="Backdrop/Mountains"]
+position = Vector2(0, 8)
+scale = Vector2(4, 4)
+texture = ExtResource("6_mountains")
+centered = false
+
+[node name="Forest" type="Parallax2D" parent="Backdrop"]
+scroll_scale = Vector2(0.54, 0)
+repeat_size = Vector2(2176, 0)
+
+[node name="Sprite" type="Sprite2D" parent="Backdrop/Forest"]
+position = Vector2(0, 8)
+scale = Vector2(4, 4)
+texture = ExtResource("7_trees")
+centered = false
+
+[node name="Trees" type="Parallax2D" parent="Backdrop"]
+scroll_scale = Vector2(0.72, 0)
+repeat_size = Vector2(2176, 0)
+
+[node name="Sprite" type="Sprite2D" parent="Backdrop/Trees"]
+position = Vector2(0, 8)
+scale = Vector2(4, 4)
+texture = ExtResource("8_foreground")
+centered = false
+
+[node name="Platforms" type="Node2D" parent="."]
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector2(163, 468)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(576, 324)
+position_smoothing_enabled = true
+position_smoothing_speed = 8.5
+
+[node name="HUD" parent="." instance=ExtResource("3_hud")]
+
+[node name="FallSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("9_fall")
+volume_db = -3.0
+bus = &"SFX"

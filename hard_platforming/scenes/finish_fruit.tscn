@@ -1,0 +1,66 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/items/cherries.png" id="1_cherries"]
+
+[sub_resource type="CircleShape2D" id="Circle_fruit"]
+radius = 21.0
+
+[sub_resource type="Animation" id="Animation_spin"]
+resource_name = "spin"
+length = 1.42
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/path = NodePath("Cherries:frame")
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1, 1.0833, 1.1667, 1.25, 1.3333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fruit"]
+_data = {&"spin": SubResource("Animation_spin")}
+
+[sub_resource type="LabelSettings" id="LabelSettings_fruit"]
+font_size = 13
+font_color = Color(1, 0.88, 0.68, 1)
+outline_size = 5
+outline_color = Color(0.18, 0.1, 0.22, 0.92)
+
+[node name="FinishFruit" type="Area2D"]
+position = Vector2(0, -45)
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+
+[node name="Sign" type="Polygon2D" parent="."]
+color = Color(0.21, 0.12, 0.24, 0.78)
+polygon = PackedVector2Array(0, -30, 30, 0, 0, 30, -30, 0)
+
+[node name="SignBorder" type="Line2D" parent="."]
+points = PackedVector2Array(0, -30, 30, 0, 0, 30, -30, 0)
+width = 1.5
+default_color = Color(1, 0.78, 0.47, 0.9)
+closed = true
+
+[node name="Cherries" type="Sprite2D" parent="."]
+scale = Vector2(2.35, 2.35)
+texture = ExtResource("1_cherries")
+hframes = 17
+
+[node name="Caption" type="Label" parent="."]
+offset_left = -54.0
+offset_top = -55.0
+offset_right = 54.0
+offset_bottom = -32.0
+mouse_filter = 2
+text = "ФИНИШ"
+label_settings = SubResource("LabelSettings_fruit")
+horizontal_alignment = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("Circle_fruit")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {&"": SubResource("AnimationLibrary_fruit")}
+autoplay = "spin"

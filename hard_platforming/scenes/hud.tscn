@@ -1,0 +1,274 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/hud.gd" id="1_hud"]
+
+[sub_resource type="StyleBoxFlat" id="Panel_dark"]
+bg_color = Color(0.13, 0.085, 0.17, 0.94)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.58, 0.39, 0.55, 0.78)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_left = 8
+corner_radius_bottom_right = 8
+
+[sub_resource type="StyleBoxFlat" id="Button_fill"]
+bg_color = Color(0.94, 0.77, 0.57, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+
+[sub_resource type="LabelSettings" id="Label_caption"]
+font_size = 13
+font_color = Color(0.88, 0.72, 0.83, 1)
+
+[sub_resource type="LabelSettings" id="Label_stat"]
+font_size = 25
+font_color = Color(1, 0.94, 0.87, 1)
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_hud")
+
+[node name="Layout" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Health" type="PanelContainer" parent="Layout"]
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 214.0
+offset_bottom = 98.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Panel_dark")
+
+[node name="Padding" type="MarginContainer" parent="Layout/Health"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 10
+
+[node name="Column" type="VBoxContainer" parent="Layout/Health/Padding"]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="Caption" type="Label" parent="Layout/Health/Padding/Column"]
+layout_mode = 2
+text = "ЗДОРОВЬЕ"
+label_settings = SubResource("Label_caption")
+
+[node name="Row" type="HBoxContainer" parent="Layout/Health/Padding/Column"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="HealthPips" type="HBoxContainer" parent="Layout/Health/Padding/Column/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 5
+
+[node name="First" type="ColorRect" parent="Layout/Health/Padding/Column/Row/HealthPips"]
+custom_minimum_size = Vector2(23, 8)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.97, 0.58, 0.62, 1)
+
+[node name="Second" type="ColorRect" parent="Layout/Health/Padding/Column/Row/HealthPips"]
+custom_minimum_size = Vector2(23, 8)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.97, 0.58, 0.62, 1)
+
+[node name="Third" type="ColorRect" parent="Layout/Health/Padding/Column/Row/HealthPips"]
+custom_minimum_size = Vector2(23, 8)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.97, 0.58, 0.62, 1)
+
+[node name="HealthValue" type="Label" parent="Layout/Health/Padding/Column/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 19
+text = "3 / 3"
+
+[node name="Stats" type="PanelContainer" parent="Layout"]
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -448.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = 98.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Panel_dark")
+
+[node name="Padding" type="MarginContainer" parent="Layout/Stats"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 8
+
+[node name="Row" type="HBoxContainer" parent="Layout/Stats/Padding"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Distance" type="VBoxContainer" parent="Layout/Stats/Padding/Row"]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+
+[node name="Caption" type="Label" parent="Layout/Stats/Padding/Row/Distance"]
+layout_mode = 2
+text = "ДИСТАНЦИЯ"
+label_settings = SubResource("Label_caption")
+
+[node name="DistanceValue" type="Label" parent="Layout/Stats/Padding/Row/Distance"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "0 м"
+label_settings = SubResource("Label_stat")
+
+[node name="Difficulty" type="VBoxContainer" parent="Layout/Stats/Padding/Row"]
+custom_minimum_size = Vector2(108, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+
+[node name="Caption" type="Label" parent="Layout/Stats/Padding/Row/Difficulty"]
+layout_mode = 2
+text = "СЛОЖНОСТЬ"
+label_settings = SubResource("Label_caption")
+
+[node name="DifficultyValue" type="Label" parent="Layout/Stats/Padding/Row/Difficulty"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "1"
+label_settings = SubResource("Label_stat")
+
+[node name="Finishes" type="VBoxContainer" parent="Layout/Stats/Padding/Row"]
+custom_minimum_size = Vector2(76, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+
+[node name="Caption" type="Label" parent="Layout/Stats/Padding/Row/Finishes"]
+layout_mode = 2
+text = "ФИНИШИ"
+label_settings = SubResource("Label_caption")
+
+[node name="FinishesValue" type="Label" parent="Layout/Stats/Padding/Row/Finishes"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "0"
+label_settings = SubResource("Label_stat")
+
+[node name="Notice" type="PanelContainer" parent="Layout"]
+unique_name_in_owner = true
+visible = false
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -152.0
+offset_top = 115.0
+offset_right = 152.0
+offset_bottom = 152.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Panel_dark")
+
+[node name="NoticeValue" type="Label" parent="Layout/Notice"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.84, 0.66, 1)
+horizontal_alignment = 1
+
+[node name="Controls" type="PanelContainer" parent="Layout"]
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -235.0
+offset_top = -60.0
+offset_right = 235.0
+offset_bottom = -20.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Panel_dark")
+
+[node name="Hint" type="Label" parent="Layout/Controls"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.96, 0.84, 0.89, 1)
+theme_override_font_sizes/font_size = 14
+text = "A / D   движение      W / пробел   прыжок ×2      R   заново"
+horizontal_alignment = 1
+
+[node name="GameOver" type="ColorRect" parent="Layout"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.085, 0.049, 0.12, 0.72)
+
+[node name="Center" type="CenterContainer" parent="Layout/GameOver"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="PanelContainer" parent="Layout/GameOver/Center"]
+custom_minimum_size = Vector2(378, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("Panel_dark")
+
+[node name="Padding" type="MarginContainer" parent="Layout/GameOver/Center/Card"]
+layout_mode = 2
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 24
+
+[node name="Column" type="VBoxContainer" parent="Layout/GameOver/Center/Card/Padding"]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="Title" type="Label" parent="Layout/GameOver/Center/Card/Padding/Column"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Забег окончен"
+horizontal_alignment = 1
+
+[node name="Summary" type="Label" parent="Layout/GameOver/Center/Card/Padding/Column"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.88, 0.72, 0.83, 1)
+text = "Пройдено 0 м · Финишей 0"
+horizontal_alignment = 1
+
+[node name="RestartButton" type="Button" parent="Layout/GameOver/Center/Card/Padding/Column"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.18, 0.10, 0.21, 1)
+theme_override_colors/font_hover_color = Color(0.29, 0.15, 0.24, 1)
+theme_override_colors/font_pressed_color = Color(0.18, 0.10, 0.21, 1)
+theme_override_colors/font_focus_color = Color(0.18, 0.10, 0.21, 1)
+theme_override_styles/normal = SubResource("Button_fill")
+theme_override_styles/hover = SubResource("Button_fill")
+theme_override_styles/pressed = SubResource("Button_fill")
+text = "Начать заново"
+
+[node name="NoticeTimer" type="Timer" parent="."]
+wait_time = 2.2
+one_shot = true

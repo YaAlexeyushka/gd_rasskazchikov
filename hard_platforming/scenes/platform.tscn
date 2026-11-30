@@ -1,0 +1,31 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/platform.gd" id="1_platform"]
+[ext_resource type="Texture2D" path="res://assets/terrain.png" id="2_terrain"]
+
+[sub_resource type="RectangleShape2D" id="Rectangle_platform"]
+resource_local_to_scene = true
+size = Vector2(144, 32)
+
+[node name="Platform" type="AnimatableBody2D"]
+collision_mask = 0
+script = ExtResource("1_platform")
+
+[node name="Surface" type="NinePatchRect" parent="."]
+offset_left = -72.0
+offset_right = 72.0
+offset_bottom = 32.0
+mouse_filter = 2
+texture = ExtResource("2_terrain")
+region_rect = Rect2(96, 64, 48, 32)
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+axis_stretch_horizontal = 1
+
+[node name="Hitbox" type="CollisionShape2D" parent="."]
+position = Vector2(0, 16)
+shape = SubResource("Rectangle_platform")
+one_way_collision = true
+one_way_collision_margin = 3.0
