@@ -1,0 +1,15 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tilesets/Tilled Dirt.png" id="1_dirt"]
+
+[sub_resource type="TileSetAtlasSource" id="Atlas_dirt"]
+texture = ExtResource("1_dirt")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+
+[resource]
+sources/0 = SubResource("Atlas_dirt")
