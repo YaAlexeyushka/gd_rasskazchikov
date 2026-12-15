@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bntd5tfgksm21"]
+
+[ext_resource type="AudioStream" uid="uid://dpt6yfpoy7dhi" path="res://Assets/music/kuzu420-life-of-a-thief-lonely-melody-background-music-433802.mp3" id="1_ous86"]
+
+[node name="MusicPlayer" type="AudioStreamPlayer" unique_id=1858003662]
+process_mode = 3
+stream = ExtResource("1_ous86")
+autoplay = true
+parameters/looping = true

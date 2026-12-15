@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://2fxkq438hxrg"]
+
+[ext_resource type="Script" uid="uid://whb10p6hdbeo" path="res://Scripts/background.gd" id="1_ltlj5"]
+[ext_resource type="Texture2D" uid="uid://b5epidu3fpebf" path="res://Assets/backgrounds/sky.png" id="1_xgxeb"]
+[ext_resource type="Texture2D" uid="uid://crpx3ww5v83np" path="res://Assets/backgrounds/castles.png" id="2_ltlj5"]
+[ext_resource type="Texture2D" uid="uid://m5pyhqlhp30i" path="res://Assets/backgrounds/clouds.png" id="3_rymcx"]
+[ext_resource type="Texture2D" uid="uid://dnj1cuvcp2si3" path="res://Assets/backgrounds/village.png" id="4_42s4r"]
+
+[node name="Background" type="Node2D" unique_id=198474645]
+script = ExtResource("1_ltlj5")
+
+[node name="Sky" type="Parallax2D" parent="." unique_id=1527074082]
+
+[node name="Sprite2D" type="Sprite2D" parent="Sky" unique_id=1085273769]
+position = Vector2(1282, 716)
+texture = ExtResource("1_xgxeb")
+
+[node name="Castle" type="Parallax2D" parent="." unique_id=241453993]
+repeat_size = Vector2(3840, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Castle" unique_id=1633305651]
+position = Vector2(-18, 312.99997)
+scale = Vector2(0.5, 0.57)
+texture = ExtResource("2_ltlj5")
+centered = false
+
+[node name="Clouds" type="Parallax2D" parent="." unique_id=1763545406]
+repeat_size = Vector2(3840, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Clouds" unique_id=1166689653]
+position = Vector2(3, -1)
+scale = Vector2(0.5, 0.576)
+texture = ExtResource("3_rymcx")
+centered = false
+
+[node name="Village" type="Parallax2D" parent="." unique_id=203564277]
+repeat_size = Vector2(7680, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Village" unique_id=2135118112]
+position = Vector2(3, -215.99998)
+scale = Vector2(1, 1.152)
+texture = ExtResource("4_42s4r")
+centered = false

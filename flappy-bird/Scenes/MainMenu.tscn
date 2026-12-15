@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://cqrovnlhqpv76"]
+
+[ext_resource type="Script" uid="uid://dwheskxf8fs05" path="res://Scripts/main_menu.gd" id="1_tt5f1"]
+[ext_resource type="PackedScene" uid="uid://2fxkq438hxrg" path="res://Scenes/background.tscn" id="2_853f1"]
+
+[node name="MainMenu" type="Control" unique_id=1976341543]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tt5f1")
+
+[node name="Background" parent="." unique_id=198474645 instance=ExtResource("2_853f1")]
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1389188816]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainBox" type="VBoxContainer" parent="CenterContainer" unique_id=1222873221]
+layout_mode = 2
+
+[node name="PlayButton" type="Button" parent="CenterContainer/MainBox" unique_id=1183151363]
+custom_minimum_size = Vector2(300, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Играть"
+
+[node name="SettingsButton" type="Button" parent="CenterContainer/MainBox" unique_id=1925254106]
+custom_minimum_size = Vector2(300, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Настройки"
+
+[node name="QuitButton" type="Button" parent="CenterContainer/MainBox" unique_id=1882150555]
+custom_minimum_size = Vector2(300, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Выход"
+
+[node name="DifficultyBox" type="VBoxContainer" parent="CenterContainer" unique_id=364780397]
+visible = false
+layout_mode = 2
+
+[node name="EasyButton" type="Button" parent="CenterContainer/DifficultyBox" unique_id=383265597]
+custom_minimum_size = Vector2(300, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Легкий режим"
+
+[node name="NormalButton" type="Button" parent="CenterContainer/DifficultyBox" unique_id=316713438]
+custom_minimum_size = Vector2(300, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Нормальный режим"
+
+[node name="HardButton" type="Button" parent="CenterContainer/DifficultyBox" unique_id=2075147295]
+custom_minimum_size = Vector2(300, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Сложный режим"
+
+[node name="EndlessButton" type="Button" parent="CenterContainer/DifficultyBox" unique_id=865307780]
+custom_minimum_size = Vector2(300, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Бесконечный режим"
+
+[node name="BackButton" type="Button" parent="CenterContainer/DifficultyBox" unique_id=1311609619]
+custom_minimum_size = Vector2(300, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Назад"
+
+[node name="SettingsBox" type="VBoxContainer" parent="CenterContainer" unique_id=439647094]
+visible = false
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+
+[node name="Volume" type="VBoxContainer" parent="CenterContainer/SettingsBox" unique_id=1703944503]
+layout_mode = 2
+
+[node name="VolumeLabel" type="Label" parent="CenterContainer/SettingsBox/Volume" unique_id=1357607692]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_font_sizes/font_size = 32
+text = "Громкость музыки"
+
+[node name="VolumeSlider" type="HSlider" parent="CenterContainer/SettingsBox/Volume" unique_id=152036998]
+layout_mode = 2
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.01
+value = 1.0
+
+[node name="BackButton" type="Button" parent="CenterContainer/SettingsBox" unique_id=1231384523]
+custom_minimum_size = Vector2(300, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Назад"

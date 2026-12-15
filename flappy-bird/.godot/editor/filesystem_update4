@@ -1,0 +1,4 @@
+res://Scenes/pause.tscn
+res://Scripts/game_over.gd
+res://Scripts/main.gd
+res://Scripts/pause.gd
