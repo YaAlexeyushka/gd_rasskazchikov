@@ -1,0 +1,167 @@
+[gd_scene format=3 uid="uid://b6uuq23tx464m"]
+
+[ext_resource type="Script" uid="uid://cbk1guj2dtlxg" path="res://lizard.gd" id="1_exame"]
+[ext_resource type="Texture2D" uid="uid://0siju0guhfcy" path="res://Assets/foes/lizard1/run_01.png" id="1_xqbsn"]
+[ext_resource type="Texture2D" uid="uid://c5u8v307xymeo" path="res://Assets/foes/death_animation/smoke_01.png" id="2_cq6r1"]
+[ext_resource type="Texture2D" uid="uid://d31aqboj3koik" path="res://Assets/foes/lizard1/run_02.png" id="2_exame"]
+[ext_resource type="Texture2D" uid="uid://prq2vi8v407n" path="res://Assets/foes/death_animation/smoke_02.png" id="3_6pxg0"]
+[ext_resource type="Texture2D" uid="uid://0pj2tf1msafp" path="res://Assets/foes/lizard1/run_03.png" id="3_q6lbr"]
+[ext_resource type="Texture2D" uid="uid://cfqbplnqx74ji" path="res://Assets/foes/lizard1/run_04.png" id="4_8a6jj"]
+[ext_resource type="Texture2D" uid="uid://bw8cxanj7rbqe" path="res://Assets/foes/death_animation/smoke_03.png" id="4_ch0kp"]
+[ext_resource type="Texture2D" uid="uid://c62ucykeb3xcb" path="res://Assets/foes/lizard1/run_05.png" id="5_a8nlg"]
+[ext_resource type="Texture2D" uid="uid://dnctohyu5qywf" path="res://Assets/foes/death_animation/smoke_04.png" id="5_nfa3m"]
+[ext_resource type="Texture2D" uid="uid://cud0mfxmd2ud2" path="res://Assets/foes/death_animation/smoke_05.png" id="6_c2xve"]
+[ext_resource type="Texture2D" uid="uid://d0hcgbm6uayfn" path="res://Assets/foes/lizard1/run_06.png" id="6_x4fai"]
+[ext_resource type="Texture2D" uid="uid://b771rg5d32y32" path="res://Assets/foes/lizard1/run_07.png" id="7_a2nwd"]
+[ext_resource type="Texture2D" uid="uid://bpy5ytnpadxu5" path="res://Assets/foes/death_animation/smoke_06.png" id="7_r3shc"]
+[ext_resource type="Texture2D" uid="uid://bn0ba8dsnpamh" path="res://Assets/foes/lizard1/run_08.png" id="8_c0xop"]
+[ext_resource type="Texture2D" uid="uid://6vx20lq1afda" path="res://Assets/foes/death_animation/smoke_07.png" id="8_uwgb6"]
+[ext_resource type="Texture2D" uid="uid://c8e6a1bswimss" path="res://Assets/foes/lizard1/run_09.png" id="9_6e3mc"]
+[ext_resource type="Texture2D" uid="uid://c2mstkkyiyp3x" path="res://Assets/foes/death_animation/smoke_08.png" id="9_mik37"]
+[ext_resource type="Texture2D" uid="uid://h1np6jfnhhn0" path="res://Assets/foes/death_animation/smoke_09.png" id="10_by6kk"]
+[ext_resource type="Texture2D" uid="uid://bxwdvaed2pqat" path="res://Assets/foes/lizard1/run_10.png" id="10_o8yq2"]
+[ext_resource type="Texture2D" uid="uid://befck0vuvnii" path="res://Assets/foes/lizard1/run_11.png" id="11_lx6nq"]
+[ext_resource type="Texture2D" uid="uid://bt62tinmtdc4l" path="res://Assets/foes/death_animation/smoke_10.png" id="11_o2w3u"]
+[ext_resource type="Texture2D" uid="uid://wewbgb3qtcnf" path="res://Assets/foes/lizard1/run_12.png" id="12_3hln1"]
+[ext_resource type="Texture2D" uid="uid://dyqqdbpcs6mkn" path="res://Assets/foes/death_animation/smoke_11.png" id="12_8mcfl"]
+[ext_resource type="Texture2D" uid="uid://5sqx4bkdudcl" path="res://Assets/foes/death_animation/smoke_12.png" id="13_2qr82"]
+[ext_resource type="Texture2D" uid="uid://b46b2upuuog87" path="res://Assets/foes/lizard1/run_13.png" id="13_daiym"]
+[ext_resource type="Texture2D" uid="uid://ca87a4mvtih8w" path="res://Assets/foes/death_animation/smoke_13.png" id="14_4rvwv"]
+[ext_resource type="Texture2D" uid="uid://c6qqpwerptip5" path="res://Assets/foes/lizard1/run_14.png" id="14_ng0nt"]
+[ext_resource type="Texture2D" uid="uid://n87uvpc3msk5" path="res://Assets/foes/death_animation/smoke_14.png" id="15_8sw15"]
+[ext_resource type="Texture2D" uid="uid://b08r8wwq81j4" path="res://Assets/foes/lizard1/run_15.png" id="15_ojayg"]
+[ext_resource type="Texture2D" uid="uid://d0hli1k4uqspc" path="res://Assets/foes/death_animation/smoke_15.png" id="16_4k8du"]
+[ext_resource type="Texture2D" uid="uid://c0m2ibmww3msq" path="res://Assets/foes/lizard1/run_16.png" id="16_7s231"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xadyu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_cq6r1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6pxg0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ch0kp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_nfa3m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_c2xve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_r3shc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_uwgb6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_mik37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_by6kk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_o2w3u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_8mcfl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_2qr82")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_4rvwv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_8sw15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_4k8du")
+}],
+"loop": 0,
+"name": &"death",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_xqbsn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_exame")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_q6lbr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_8a6jj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_a8nlg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_x4fai")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_a2nwd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_c0xop")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_6e3mc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_o8yq2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_lx6nq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_3hln1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_daiym")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ng0nt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ojayg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_7s231")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 30.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_appg1"]
+size = Vector2(354, 53)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rymcx"]
+size = Vector2(362, 88.5)
+
+[node name="Lizard" type="CharacterBody2D" unique_id=225758546]
+script = ExtResource("1_exame")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=787872522]
+sprite_frames = SubResource("SpriteFrames_xadyu")
+animation = &"run"
+
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=2000097832]
+position = Vector2(10, 27)
+shape = SubResource("RectangleShape2D_appg1")
+debug_color = Color(0.75239545, 0.4416528, 0.3411553, 0.41960785)
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1455307080]
+
+[node name="Collision" type="CollisionShape2D" parent="Hitbox" unique_id=1282754104]
+position = Vector2(9, 8.25)
+shape = SubResource("RectangleShape2D_rymcx")
+debug_color = Color(0.75239545, 0.4416528, 0.3411553, 0.41960785)
+
+[node name="ScreenNotifier" type="VisibleOnScreenNotifier2D" parent="." unique_id=1275603340]

@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bk1bp5ijyn1yi"]
+
+[ext_resource type="Script" uid="uid://cyeoea2itvoiu" path="res://Scripts/pause.gd" id="1_p8av3"]
+
+[node name="Pause" type="CanvasLayer" unique_id=1432633683]
+process_mode = 3
+script = ExtResource("1_p8av3")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1147916518]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.011764706, 0.011764706, 0.011764706, 0.5921569)
+
+[node name="Center" type="CenterContainer" parent="." unique_id=828421139]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Box" type="VBoxContainer" parent="Center" unique_id=307026816]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Center/Box" unique_id=1890617553]
+layout_mode = 2
+theme_override_font_sizes/font_size = 104
+text = "Пауза"
+horizontal_alignment = 1
+
+[node name="ResumeButton" type="Button" parent="Center/Box" unique_id=406160310]
+layout_mode = 2
+theme_override_font_sizes/font_size = 58
+text = "Продолжить"
+flat = true
+
+[node name="RestartButton" type="Button" parent="Center/Box" unique_id=537890453]
+layout_mode = 2
+theme_override_font_sizes/font_size = 58
+text = "Начать заново"
+flat = true
+
+[node name="MenuButton" type="Button" parent="Center/Box" unique_id=691782448]
+layout_mode = 2
+theme_override_font_sizes/font_size = 58
+text = "Вернуться в меню"
+flat = true

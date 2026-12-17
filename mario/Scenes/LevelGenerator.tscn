@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cllpwk81lmlf8"]
+
+[ext_resource type="Script" uid="uid://cbm8u028y5chj" path="res://Scripts/floor_generator.gd" id="1_08j6b"]
+
+[node name="FloorGenerator" type="Node2D" unique_id=1548059703]
+position = Vector2(4, 1029)
+script = ExtResource("1_08j6b")

@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://btc0k2gf8ltx3"]
+
+[ext_resource type="Script" uid="uid://bcbxm2sqbfwn3" path="res://Scripts/background.gd" id="1_4aqey"]
+[ext_resource type="Texture2D" uid="uid://cgyjgrcdafbu2" path="res://Assets/Backgrounds/ancient_rome_architecture_12800x1440_v2_x1_fog.png" id="1_sn1xx"]
+[ext_resource type="Texture2D" uid="uid://dmusmt44pwu0p" path="res://Assets/Backgrounds/roman_ochre_foreground_12800x1440_x1.png" id="2_pojwb"]
+[ext_resource type="Texture2D" uid="uid://cw7b271b3phwq" path="res://Assets/Backgrounds/roman_sky_sun_2560x1440.png" id="2_xgxeb"]
+[ext_resource type="Texture2D" uid="uid://cgqhn0uvthcxv" path="res://Assets/Backgrounds/roman_far_landscape_12800x1440_x1.png" id="3_rymcx"]
+[ext_resource type="Texture2D" uid="uid://j4vpuihdk2y5" path="res://Assets/Backgrounds/roman_near_background_12800x1440_x1_light_haze.png" id="4_ltlj5"]
+
+[node name="Background" type="ParallaxBackground" unique_id=1818792829]
+script = ExtResource("1_4aqey")
+
+[node name="Sky" type="ParallaxLayer" parent="." unique_id=1507660152]
+
+[node name="Sprite2D" type="Sprite2D" parent="Sky" unique_id=397754613]
+position = Vector2(1237, 749)
+scale = Vector2(2, 2.32)
+texture = ExtResource("2_xgxeb")
+
+[node name="LandScape" type="ParallaxLayer" parent="." unique_id=337152210]
+
+[node name="Sprite2D" type="Sprite2D" parent="LandScape" unique_id=476770341]
+position = Vector2(2502, 497)
+scale = Vector2(0.39316404, 0.76666665)
+texture = ExtResource("3_rymcx")
+
+[node name="Architecture" type="ParallaxLayer" parent="." unique_id=1762233084]
+
+[node name="Sprite2D" type="Sprite2D" parent="Architecture" unique_id=1516989834]
+position = Vector2(2552, 603)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("1_sn1xx")
+
+[node name="Near_Background" type="ParallaxLayer" parent="." unique_id=1677632244]
+
+[node name="Sprite2D" type="Sprite2D" parent="Near_Background" unique_id=1401508268]
+position = Vector2(3178, 562)
+scale = Vector2(0.5, 0.58)
+texture = ExtResource("4_ltlj5")
+
+[node name="Ground" type="ParallaxLayer" parent="." unique_id=25032165]
+
+[node name="Sprite2D" type="Sprite2D" parent="Ground" unique_id=219043629]
+position = Vector2(2536, 1176)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("2_pojwb")

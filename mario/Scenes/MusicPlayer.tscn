@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cdab7gu1v88b2"]
+
+[ext_resource type="AudioStream" uid="uid://c0lv54bhwdeap" path="res://Assets/Music/tatamusic-italy-italian-music-485205.mp3" id="1_5psdy"]
+
+[node name="MusicPlayer" type="AudioStreamPlayer" unique_id=944060313]
+process_mode = 3
+stream = ExtResource("1_5psdy")
+autoplay = true
+parameters/looping = true

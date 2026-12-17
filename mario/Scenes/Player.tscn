@@ -1,0 +1,270 @@
+[gd_scene format=3 uid="uid://cnua63nkpbqxd"]
+
+[ext_resource type="Script" uid="uid://ccmetybqlhncl" path="res://Scripts/player.gd" id="1_ddly5"]
+[ext_resource type="Texture2D" uid="uid://bi181gw2rlg12" path="res://Assets/Characters/Player/animations/jump/jump-01.png" id="2_omi2y"]
+[ext_resource type="Texture2D" uid="uid://do635n860eg6k" path="res://Assets/Characters/Player/animations/jump/jump-02.png" id="3_75iyv"]
+[ext_resource type="Texture2D" uid="uid://5prgkfetbllf" path="res://Assets/Characters/Player/animations/jump/jump-03.png" id="4_yrofn"]
+[ext_resource type="Texture2D" uid="uid://dqvxsr245aj3a" path="res://Assets/Characters/Player/animations/jump/jump-04.png" id="5_5gg6q"]
+[ext_resource type="Texture2D" uid="uid://dujysaqqwvwkg" path="res://Assets/Characters/Player/animations/jump/jump-05.png" id="6_wenux"]
+[ext_resource type="Texture2D" uid="uid://bw67yud4xvqkm" path="res://Assets/Characters/Player/animations/jump/jump-06.png" id="7_vy33c"]
+[ext_resource type="Texture2D" uid="uid://c5xstjhpu8mgi" path="res://Assets/Characters/Player/animations/jump/jump-07.png" id="8_h1ppb"]
+[ext_resource type="Texture2D" uid="uid://db32oelvdbj63" path="res://Assets/Characters/Player/animations/jump/jump-08.png" id="9_k22kr"]
+[ext_resource type="Texture2D" uid="uid://clrhubfgdfut4" path="res://Assets/Characters/Player/animations/jump/jump-09.png" id="10_h4i3a"]
+[ext_resource type="Texture2D" uid="uid://cn3fw4m1vhr4m" path="res://Assets/Characters/Player/animations/jump/jump-10.png" id="11_rocfp"]
+[ext_resource type="Texture2D" uid="uid://dlqq7p8phrhxc" path="res://Assets/Characters/Player/animations/jump/jump-11.png" id="12_uytvf"]
+[ext_resource type="Texture2D" uid="uid://kxqk6y4y0jb0" path="res://Assets/Characters/Player/animations/jump/jump-12.png" id="13_s7lb4"]
+[ext_resource type="Texture2D" uid="uid://ct712un8udf7a" path="res://Assets/Characters/Player/animations/jump/jump-13.png" id="14_ed4yo"]
+[ext_resource type="Texture2D" uid="uid://b5y2w653jwywn" path="res://Assets/Characters/Player/animations/jump/jump-14.png" id="15_fsa4a"]
+[ext_resource type="Texture2D" uid="uid://c137wq7cu3dvn" path="res://Assets/Characters/Player/animations/jump/jump-15.png" id="16_6f3s4"]
+[ext_resource type="Texture2D" uid="uid://doy6wit2cgah6" path="res://Assets/Characters/Player/animations/jump/jump-16.png" id="17_l3y8b"]
+[ext_resource type="Texture2D" uid="uid://dvcrfb1miqux0" path="res://Assets/Characters/Player/animations/land/land-01.png" id="18_ujsok"]
+[ext_resource type="Texture2D" uid="uid://bqjnpgc15bu0r" path="res://Assets/Characters/Player/animations/land/land-02.png" id="19_txwsf"]
+[ext_resource type="Texture2D" uid="uid://ddnc557dgfnob" path="res://Assets/Characters/Player/animations/land/land-03.png" id="20_i10l2"]
+[ext_resource type="Texture2D" uid="uid://b28u3kcqpqnj2" path="res://Assets/Characters/Player/animations/land/land-04.png" id="21_fgqou"]
+[ext_resource type="Texture2D" uid="uid://dve50hd7hhpwu" path="res://Assets/Characters/Player/animations/land/land-05.png" id="22_01r87"]
+[ext_resource type="Texture2D" uid="uid://cn04r4wvw5i46" path="res://Assets/Characters/Player/animations/land/land-06.png" id="23_jhxql"]
+[ext_resource type="Texture2D" uid="uid://cejlpkk322ro6" path="res://Assets/Characters/Player/animations/land/land-07.png" id="24_ilb4b"]
+[ext_resource type="Texture2D" uid="uid://wb1pshd5h4gv" path="res://Assets/Characters/Player/animations/land/land-08.png" id="25_tlew5"]
+[ext_resource type="Texture2D" uid="uid://cs2b5h36fbydw" path="res://Assets/Characters/Player/animations/run/run-01.png" id="26_h55a1"]
+[ext_resource type="Texture2D" uid="uid://boj6wcsi0x0ih" path="res://Assets/Characters/Player/animations/run/run-02.png" id="27_dqj3d"]
+[ext_resource type="Texture2D" uid="uid://dmnriirjdwqq1" path="res://Assets/Characters/Player/animations/run/run-03.png" id="28_f6yay"]
+[ext_resource type="Texture2D" uid="uid://pg4b70mpltn5" path="res://Assets/Characters/Player/animations/run/run-04.png" id="29_ao2s2"]
+[ext_resource type="Texture2D" uid="uid://dpy1ne2yiorq" path="res://Assets/Characters/Player/animations/run/run-05.png" id="30_opjds"]
+[ext_resource type="Texture2D" uid="uid://boswtbpx2kuyr" path="res://Assets/Characters/Player/animations/run/run-06.png" id="31_6626w"]
+[ext_resource type="Texture2D" uid="uid://dsp8eljtoqj3v" path="res://Assets/Characters/Player/animations/run/run-07.png" id="32_867uf"]
+[ext_resource type="Texture2D" uid="uid://1y7p25o4snho" path="res://Assets/Characters/Player/animations/run/run-08.png" id="33_6ilcf"]
+[ext_resource type="Texture2D" uid="uid://ctsntneqfmdmc" path="res://Assets/Characters/Player/animations/run/run-09.png" id="34_6id3a"]
+[ext_resource type="Texture2D" uid="uid://bcdfxsl5hq7we" path="res://Assets/Characters/Player/animations/run/run-10.png" id="35_w1x0d"]
+[ext_resource type="Texture2D" uid="uid://cw5ouu3lyq6cp" path="res://Assets/Characters/Player/animations/run/run-11.png" id="36_ovjwc"]
+[ext_resource type="Texture2D" uid="uid://dd5lk6wj71pab" path="res://Assets/Characters/Player/animations/run/run-12.png" id="37_jawh0"]
+[ext_resource type="Texture2D" uid="uid://dh0fklk7qecrj" path="res://Assets/Characters/Player/animations/run/run-13.png" id="38_jq6en"]
+[ext_resource type="Texture2D" uid="uid://u3fsas0yq56l" path="res://Assets/Characters/Player/animations/run/run-14.png" id="39_1g8ls"]
+[ext_resource type="Texture2D" uid="uid://c3jprp707o7pv" path="res://Assets/Characters/Player/animations/run/run-15.png" id="40_4wp3f"]
+[ext_resource type="Texture2D" uid="uid://cfpetb3frnunf" path="res://Assets/Characters/Player/animations/run/run-16.png" id="41_x1vvj"]
+[ext_resource type="Texture2D" uid="uid://d1w6d0xl2ugkf" path="res://Assets/Characters/Player/animations/walk/walk-01.png" id="42_y07qb"]
+[ext_resource type="Texture2D" uid="uid://iq1qxwn20sxj" path="res://Assets/Characters/Player/animations/walk/walk-02.png" id="43_50dqm"]
+[ext_resource type="Texture2D" uid="uid://cmiw838bo0trm" path="res://Assets/Characters/Player/animations/walk/walk-03.png" id="44_7j56s"]
+[ext_resource type="Texture2D" uid="uid://bwsufm31ito6b" path="res://Assets/Characters/Player/animations/walk/walk-04.png" id="45_24qlq"]
+[ext_resource type="Texture2D" uid="uid://dpnpxauqiakid" path="res://Assets/Characters/Player/animations/walk/walk-05.png" id="46_wc235"]
+[ext_resource type="Texture2D" uid="uid://dl0x48ri0waxj" path="res://Assets/Characters/Player/animations/walk/walk-06.png" id="47_ibc4f"]
+[ext_resource type="Texture2D" uid="uid://w0mrcp22sbpk" path="res://Assets/Characters/Player/animations/walk/walk-07.png" id="48_b4mdf"]
+[ext_resource type="Texture2D" uid="uid://cqvfaa7s57dsm" path="res://Assets/Characters/Player/animations/walk/walk-08.png" id="49_p08dw"]
+[ext_resource type="Texture2D" uid="uid://j8bsfomewk8a" path="res://Assets/Characters/Player/animations/walk/walk-09.png" id="50_ygeqm"]
+[ext_resource type="Texture2D" uid="uid://udrg652ijqv5" path="res://Assets/Characters/Player/animations/walk/walk-10.png" id="51_r3wjv"]
+[ext_resource type="Texture2D" uid="uid://dcmsoqym86mxd" path="res://Assets/Characters/Player/animations/walk/walk-11.png" id="52_yg2vm"]
+[ext_resource type="Texture2D" uid="uid://btarnd28y2qqi" path="res://Assets/Characters/Player/animations/walk/walk-12.png" id="53_cqava"]
+[ext_resource type="Texture2D" uid="uid://cwvqbmgp4v8pe" path="res://Assets/Characters/Player/animations/walk/walk-13.png" id="54_6m422"]
+[ext_resource type="Texture2D" uid="uid://bcneo7g1jeqsr" path="res://Assets/Characters/Player/animations/walk/walk-14.png" id="55_rmrb7"]
+[ext_resource type="Texture2D" uid="uid://dxxh80732mpru" path="res://Assets/Characters/Player/animations/walk/walk-15.png" id="56_njfn6"]
+[ext_resource type="Texture2D" uid="uid://gw4ocfcnpuj5" path="res://Assets/Characters/Player/animations/walk/walk-16.png" id="57_y8to0"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xadyu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_omi2y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_75iyv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_yrofn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_5gg6q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_wenux")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_vy33c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_h1ppb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_k22kr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_h4i3a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_rocfp")
+}, {
+"duration": 1.5,
+"texture": ExtResource("12_uytvf")
+}, {
+"duration": 1.5,
+"texture": ExtResource("13_s7lb4")
+}, {
+"duration": 1.5,
+"texture": ExtResource("14_ed4yo")
+}, {
+"duration": 2.0,
+"texture": ExtResource("15_fsa4a")
+}, {
+"duration": 2.0,
+"texture": ExtResource("16_6f3s4")
+}, {
+"duration": 2.0,
+"texture": ExtResource("17_l3y8b")
+}],
+"loop": 0,
+"name": &"jump",
+"speed": 30.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_ujsok")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_txwsf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_i10l2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_fgqou")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_01r87")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_jhxql")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_ilb4b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_tlew5")
+}],
+"loop": 0,
+"name": &"land",
+"speed": 35.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("26_h55a1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_dqj3d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_f6yay")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_ao2s2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_opjds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_6626w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_867uf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_6ilcf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_6id3a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_w1x0d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_ovjwc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_jawh0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_jq6en")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_1g8ls")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_4wp3f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_x1vvj")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("42_y07qb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_50dqm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_7j56s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_24qlq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_wc235")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_ibc4f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_b4mdf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_p08dw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_ygeqm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_r3wjv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_yg2vm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_cqava")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_6m422")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_rmrb7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_njfn6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_y8to0")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 15.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xadyu"]
+radius = 56.0
+height = 272.0
+
+[node name="Player" type="CharacterBody2D" unique_id=295277003]
+position = Vector2(1246, 708)
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_ddly5")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1625473603]
+position = Vector2(4, 0)
+sprite_frames = SubResource("SpriteFrames_xadyu")
+animation = &"jump"
+frame = 15
+frame_progress = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1546944985]
+position = Vector2(4, 0)
+shape = SubResource("CapsuleShape2D_xadyu")
